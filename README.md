@@ -15,6 +15,10 @@ Focus Lab is not a medical, diagnostic, or therapeutic service. It does not test
 
 Each game supports Easy, Normal, and Hard modes. Selected difficulty and best local score are stored in `localStorage`; no personal data is collected.
 
+## Site content
+
+The site includes original guide pages for each game, an About page, Privacy Policy, Terms of Use, and Contact page. These pages are intended to make the site easier to review and navigate while keeping the content aligned with the actual service.
+
 ## Local development
 
 ```bash

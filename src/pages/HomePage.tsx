@@ -49,6 +49,17 @@ export function HomePage() {
           </article>
         ))}
       </div>
+      <section className="content-preview">
+        <div>
+          <p className="eyebrow">Player notes</p>
+          <h2>Read the Focus Lab guides</h2>
+          <p>
+            The guides explain how each game works, how difficulty changes the round, and why scores should be treated
+            as game feedback rather than personal assessment.
+          </p>
+        </div>
+        <Link className="button-link" to="/guides">Open guides</Link>
+      </section>
       <p className="notice">
         Focus Lab is not a medical, diagnostic, or therapeutic service. Results are only game summaries and do not
         assess cognitive ability or health status.

@@ -23,6 +23,14 @@ export function AboutPage() {
           motion settings, and the games do not rely on color alone to communicate state.
         </p>
       </div>
+      <div className="info-band">
+        <h2>Editorial approach</h2>
+        <p>
+          Focus Lab keeps each page focused on one purpose: playing a game, reading a guide, or reviewing site
+          information. The site avoids duplicate filler pages and does not hide unfinished features behind inactive
+          buttons.
+        </p>
+      </div>
     </section>
   );
 }
