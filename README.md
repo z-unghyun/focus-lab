@@ -49,12 +49,16 @@ Use these settings in Cloudflare Pages:
 
 The file `public/_redirects` contains `/* /index.html 200`, so direct SPA routes such as `/focus-radar` work after refresh.
 
+If the deployed page is blank, first confirm Cloudflare is serving `dist` as the build output directory. Serving the repository root will load the source `index.html` without the compiled JavaScript bundle.
+
 CLI deployment, if authenticated:
 
 ```bash
 npm run build
 npx wrangler pages deploy dist --project-name focus-lab
 ```
+
+For Cloudflare Workers Static Assets, `wrangler.jsonc` points to `./dist` and uses single-page application fallback.
 
 ## Project structure
 
